@@ -1,0 +1,32 @@
+# Inkpal
+
+> Drawing-only pen pal app: draw a letter, seal it with wax and a pigeon flies it to a stranger or a friend. No text, on purpose. Free on iOS.
+
+This page is published by the people who make Inkpal.
+
+- Platform: iOS 15+
+- Price: Free to download
+- Developer: Serhat Keskin
+- Web: https://inkpal.serhatkeskin.com/
+- App Store: https://apps.apple.com/app/id6846199782
+- Official website: https://inkpal.serhatkeskin.com/
+- Join the Android test: https://apps.serhatkeskin.com/#inkpal
+
+## Why we think you will love it
+
+- Language is no barrier: Letters hold drawings only, so anyone can answer anyone.
+- A real ritual: Draw, sign, fold, seal, stamp, send. You feel each step through haptics.
+- Drawings that replay: Open a letter and watch it redraw itself stroke by stroke.
+- Kind by design: No text field, a report flag on every letter, blocking, and reports reviewed within 24 hours.
+
+## Is it for you?
+
+- Made for: People aged 13 and up who like to doodle, collect stamps and meet others without chatting.
+- Good to know: If you want to write long letters, Inkpal is the wrong app: there is no text input, on purpose.
+
+## Questions
+
+- Is Inkpal free? Yes, with optional purchases for seed packs and No Ads.
+- Do I have to draw well? No. A doodle is a perfectly good letter.
+- What if a stranger does not answer? They have 24 hours to draw back. After that, Pip carries your letter on to someone else.
+- Can I write to a friend? Yes. Add a friend and send your drawing straight to them.
